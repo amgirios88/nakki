@@ -10,6 +10,7 @@
 6. [Work with me](#6-work-with-me)
 7. [Nakki en otros juegos](#7-nakki-en-otros-juegos)
 8. [Nakki en The Sims 4](#8-nakki-en-the-sims-4)
+9. [Nakki en TTRPG de The Magnus Archives](#9-nakki-en-ttrpg-de-the-magnus-archives)
 
 ## 1. ¿Quién es Nakki?
 Nakki es la maestra de ceremonias del canal.
@@ -77,6 +78,11 @@ En el resto de juegos (RuneScape: Dragonwilds, etc), Nakki aún cuenta las muert
 
 ## 8. Nakki en The Sims 4
 Estoy trabajando en un mod en el que Nakki puede controlar un Sim (tanto en solitario como un Sim que vive con el mío), mientras oímos sus pensamientos y por qué decide hacer ciertas acciones. Todo on-premises, usando los recursos de mi portátil en exclusiva. Pero aún está en desarrollo (soy nueva a moddear los Sims).
+
+## 9. Nakki en TTRPG de The Magnus Archives
+Sesión en directo mensual (aprox) de nuestra partida de rol (TTRPG) basada en The Magnus Archives, siguiendo las aventuras de Merche y Anheuser en este universo de terror lleno de entidades que quieres alimentarse del miedo humano. Naki se encarga de los dados y reacciona a estos. En el chat podéis usar ciertos stickers que aparecerán en pantalla para reaccionar a situaciones. Aquí está la lista:
+
+![7D2D Twitch Integration](https://github.com/amgirios88/nakki/blob/db0a80409684f844cee2050901c31cdffcef71b5/images/stickers_nakki.png)
 
 ## Si tenéis alguna sugerencia, podéis mandarla al Twitter del canal (@CircDeLHorta).
 (Arte de Nakki hecho por mí, no usar. Nakki está inspirada en el personaje Nikola Orsinov de The Magnus Archives, un podcast del que soy muy fan -de hecho jugamos al roleplay de TMA en el canal también-. Nakki es un script hecho por Rachy. No muerde. Casi. · Disclaimer: Nakki es un programa offline que lee el chat en tiempo real. Nakki’s voice (AlesiaDavina, Pixabay))
