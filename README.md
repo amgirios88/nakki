@@ -82,7 +82,7 @@ Estoy trabajando en un mod en el que Nakki puede controlar un Sim (tanto en soli
 ## 9. Nakki en TTRPG de The Magnus Archives
 Sesión en directo mensual (aprox) de nuestra partida de rol (TTRPG) basada en The Magnus Archives, siguiendo las aventuras de Merche y Anheuser en este universo de terror lleno de entidades que quieres alimentarse del miedo humano. Naki se encarga de los dados y reacciona a estos. En el chat podéis usar ciertos stickers que aparecerán en pantalla para reaccionar a situaciones. Aquí está la lista:
 
-![TMA_stickers]([https://github.com/amgirios88/nakki/blob/db0a80409684f844cee2050901c31cdffcef71b5/images/stickers_nakki.png])
+![TMA_stickers]([(https://github.com/amgirios88/nakki/blob/a4a0210db92a3b6b6eff59efbae83451c9edd8e1/images/stickers_nakki.png)])
 
 ## Si tenéis alguna sugerencia, podéis mandarla al Twitter del canal (@CircDeLHorta).
 (Arte de Nakki hecho por mí, no usar. Nakki está inspirada en el personaje Nikola Orsinov de The Magnus Archives, un podcast del que soy muy fan -de hecho jugamos al roleplay de TMA en el canal también-. Nakki es un script hecho por Rachy. No muerde. Casi. · Disclaimer: Nakki es un programa offline que lee el chat en tiempo real. Nakki’s voice (AlesiaDavina, Pixabay))
